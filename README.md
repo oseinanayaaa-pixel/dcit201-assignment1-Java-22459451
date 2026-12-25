@@ -1,7 +1,10 @@
 # dcit201-assignment1-Java-22459451
 Name : Nana Yaa Agyeiwaa Osei
+
 Student ID: 22459451
-Repository:
+
+Repository:git@github.com:oseinanayaaa-pixel/dcit201-assignment1-Java-22459451.git
+
 ## Question 1: Encapsulation
 
 How to run:
