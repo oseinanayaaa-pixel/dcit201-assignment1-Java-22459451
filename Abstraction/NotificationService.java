@@ -1,0 +1,32 @@
+// Name: Nana Yaa Agyeiwaa Osei
+// Student ID: 22459451
+// Question 4: Abstraction
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class NotificationService {
+    private final List<Notification> notifications = new ArrayList<>();
+
+    public void add(Notification n) {
+        notifications.add(n);
+    }
+
+    public double sendAll() {
+        double total = 0;
+        for (Notification n : notifications) {
+            System.out.println(n.send());
+            total += n.getCost();
+        }
+        return total;
+    }
+
+    public void scheduleAll(String dateTime) {
+        for (Notification n : notifications) {
+            if (n instanceof Schedulable s) {
+                System.out.println(s.schedule(dateTime));
+            }
+        }
+    }
+}
+
