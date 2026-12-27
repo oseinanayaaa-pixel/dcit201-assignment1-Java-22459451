@@ -7,7 +7,7 @@ Repository:git@github.com:oseinanayaaa-pixel/dcit201-assignment1-Java-22459451.g
 
 ## Question 1: Encapsulation
 
-How to run:
+ run:
 ```
 cd q1-encapsulation
 javac *.java
@@ -60,8 +60,6 @@ Reg: GW-1357-24 | Capacity: 30 | Company: VIP | Wi-Fi: Yes
 Fare for 20 km: GHS 120.00
 ```
 
-In your README:
-
 Class hierarchy:
 ```
 Vehicle
@@ -83,7 +81,7 @@ The method is declared final in Vehicle, so a subclass is not allowed to overrid
 
 ## Question 3: Polymorphism
 
-How to run:
+ run:
 ```
 cd q3-polymorphism
 javac *.java
@@ -104,16 +102,14 @@ Kofi Boateng worked 170.0 hours
 Esi Owusu sold GHS 15000.0
 Yaw Asante is on a fixed amount
 ```
-
-In your README:
+ README:
 
 Compile-time polymorphism is the two calculateBonus methods (overloading). Java picks one from the arguments when compiling.
 
 Run-time polymorphism is calculatePay() and getRole() being overridden. Java picks the method from the real object while the program runs, so each employee shows the correct role even though the array type is Employee[].
 
 ## Question 4: Abstraction
-
-How to run:
+run:
 ```
 cd q4-abstraction
 javac *.java
@@ -133,7 +129,7 @@ SMS to 0209876543 scheduled for 2027-01-10 09:00
 Email to ama@st.ug.edu.gh scheduled for 2027-01-10 09:00
 ```
 
-In your README:
+README:
 
 Compiler error for new Notification(...):
 ```
