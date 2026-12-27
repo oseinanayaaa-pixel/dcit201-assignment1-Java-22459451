@@ -10,12 +10,10 @@ public class PushNotification extends Notification {
         this.recipient = recipient;
     }
 
-    @Override
     public String getType() {
         return "Push";
     }
 
-    @Override
     public boolean isValid() {
         return isValidRecipient();
     }

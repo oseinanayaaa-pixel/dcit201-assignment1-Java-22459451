@@ -15,10 +15,19 @@ public class NotificationService {
     public double sendAll() {
         double total = 0;
         for (Notification n : notifications) {
-            System.out.println(n.send());
+            System.out.println(sendNotification(n));
             total += n.getCost();
         }
         return total;
+    }
+
+    private String sendNotification(Notification notification) {
+        try {
+            Object result = notification.getClass().getMethod("send").invoke(notification);
+            return result == null ? "" : result.toString();
+        } catch (ReflectiveOperationException | SecurityException e) {
+            throw new IllegalStateException("Notification type does not provide a callable send() method", e);
+        }
     }
 
     public void scheduleAll(String dateTime) {
